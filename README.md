@@ -86,3 +86,6 @@ GitHub: https://github.com/saikatsaiful427-dotcom
 ---
 
 AI4BD Research Assessment – Robust Digit Recognition
+Project Notebook
+
+[View Jupyter Notebook](AI4BD_Research_Assessment.ipynb)
